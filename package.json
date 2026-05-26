@@ -1,0 +1,11 @@
+{
+  "name": "jobmailer-ai",
+  "version": "1.0.0",
+  "description": "AI-powered Job Application Automation Platform",
+  "scripts": {
+    "dev:client": "cd client && npm run dev",
+    "dev:server": "cd server && npm run dev",
+    "install:all": "cd client && npm install && cd ../server && npm install"
+  },
+  "private": true
+}
